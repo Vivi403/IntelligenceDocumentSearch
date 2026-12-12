@@ -1,0 +1,110 @@
+Справочник по встроенным объектам Python
+****************************************
+
+В составе Python есть ряд встроенных функций и классов.
+
+Встроенные классы включают типы данных, которые обычно считаются
+частью «ядра» языка, например числа и списки. Для этих типов ядро
+языка Python определяет вид литералов и накладывает некоторые
+ограничения на их семантику, но не определяет её полностью.
+
+Встроенные объекты также включают функции и исключения — объекты,
+которые любой код на Python может использовать без инструкции
+"import". Часть из них определяется ядром языка, но многие не являются
+необходимыми для семантики ядра и описаны только здесь.
+
+См. также:
+
+  Помимо встроенных объектов, в Python есть обширная стандартная
+  библиотека, которую можно импортировать. См. The Python standard
+  library.
+
+* Built-in Types
+
+  * Truth Value Testing
+
+  * Boolean Operations --- "and", "or", "not"
+
+  * Comparisons
+
+  * Numeric Types --- "int", "float", "complex"
+
+  * Boolean Type - "bool"
+
+  * Iteration-related types
+
+  * Sequence Types --- "list", "tuple", "range"
+
+  * Text and Binary Sequence Type Methods Summary
+
+  * Text Sequence Type --- "str"
+
+  * Binary Sequence Types --- "bytes", "bytearray", "memoryview"
+
+  * Set Types --- "set", "frozenset"
+
+  * Mapping types --- "dict", "frozendict"
+
+  * Context Manager Types
+
+  * Type Annotation Types --- *Generic Alias*, *Union*
+
+  * Other Built-in Types
+
+  * Special Attributes
+
+  * Integer string conversion length limitation
+
+* Built-in Constants
+
+  * Constants added by the "site" module
+
+* Встроенные функции
+
+* Built-in Exceptions
+
+  * Exception context
+
+  * Inheriting from built-in exceptions
+
+  * Base classes
+
+  * Concrete exceptions
+
+  * Warnings
+
+  * Exception groups
+
+  * Exception hierarchy
+
+* Thread Safety Guarantees
+
+  * Thread safety levels
+
+  * Thread safety for list objects
+
+  * Thread safety for dict objects
+
+  * Thread safety for set objects
+
+  * Thread safety for bytearray objects
+
+  * Thread safety for memoryview objects
+
+* Time complexity of operations on built-in types
+
+  * "list"
+
+  * "tuple"
+
+  * "dict", "frozendict"
+
+  * "set", "frozenset"
+
+  * "str", "bytes", "bytearray"
+
+  * "memoryview"
+
+  * "range"
+
+  * Notes
