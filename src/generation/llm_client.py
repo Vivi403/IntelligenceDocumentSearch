@@ -2,7 +2,7 @@ import ollama
 import re
 
 
-def generate_answer(prompt: str, max_tokens: int = 520) -> str:
+def generate_answer(prompt: str, max_tokens: int = 600) -> str:
     response = ollama.chat(
         model="qwen3:4b",
         messages=[
@@ -16,6 +16,7 @@ def generate_answer(prompt: str, max_tokens: int = 520) -> str:
                     "Не используй вводные фразы. "
                     "Пиши кратко, связно и по существу. "
                     "Используй только предоставленный контекст."
+                    
                 ),
             },
             {"role": "user", "content": prompt},

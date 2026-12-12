@@ -1,3 +1,6 @@
+import os
+import time
+
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams
 from qdrant_client.models import PointStruct
@@ -7,9 +10,18 @@ VECTOR_SIZE = 384
 
 
 def get_qdrant_client():
+    return QdrantClient(url=os.getenv("QDRANT_URL", "http://localhost:6333"))
 
-    client = QdrantClient(url="http://localhost:6333")
-    return client
+
+def wait_for_qdrant(client, attempts=30, delay=2):
+    for attempt in range(attempts):
+        try:
+            client.get_collections()
+            return
+        except Exception:
+            if attempt == attempts - 1:
+                raise
+            time.sleep(delay)
 
 
 def create_collection(client):

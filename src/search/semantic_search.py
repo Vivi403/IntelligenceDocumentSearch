@@ -1,7 +1,6 @@
 from src.embedder import create_embeddings
 from src.db.qdrant_store import get_qdrant_client, search_vectors
 from src.db.repositories import get_chunks_by_ids
-from src.embedder import load_model
 from src.settings import SEARCH_LIMIT
 
 

@@ -2,7 +2,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
 from src.embedder import load_model
-from src.db.qdrant_store import get_qdrant_client
+from src.db.qdrant_store import create_collection, get_qdrant_client, wait_for_qdrant
 from src.api.routes import router
 
 from pathlib import Path
@@ -15,6 +15,8 @@ async def lifespan(app: FastAPI):
 
     app.state.model = load_model()
     app.state.client = get_qdrant_client()
+    wait_for_qdrant(app.state.client)
+    create_collection(app.state.client)
 
     yield
 
